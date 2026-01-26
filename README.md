@@ -9,7 +9,7 @@
 ## Additional Help and Troubleshooting
 For further assistance or if you need help, refer to the [PX4 ROS2 User Guide](https://docs.px4.io/main/en/ros2/user_guide.html).
 
-With dockerfiles: https://github.com/Prisma-Drone-Team/sitl_utils
+With dockerfiles: git clone --recursive https://github.com/Prisma-Drone-Team/uav_motion_stack.git -b main
 
 ## 1. Starting the PX4 SITL Simulation in Gazebo Classic
 1. Navigate to the PX4 SITL directory:
